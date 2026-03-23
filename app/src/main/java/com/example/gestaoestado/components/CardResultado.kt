@@ -18,8 +18,8 @@ import androidx.compose.ui.unit.sp
 
 @Composable
 fun CardResultado(
-    juros: Double,
-    montante: Double
+    juros: Any,
+    montante: Any
 ) {
 
     Card(
